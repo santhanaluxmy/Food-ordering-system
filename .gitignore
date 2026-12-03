@@ -6,6 +6,8 @@
 # Python
 venv/
 .venv/
+env/
+ENV/
 __pycache__/
 *.pyc
 
@@ -15,6 +17,20 @@ dist/
 
 # VS Code
 .vscode/
+
+# Credentials
+.aws/
+.netrc
+.npmrc
+.pypirc
+credentials.json
+credentials.*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
 
 # macOS
 .DS_Store
